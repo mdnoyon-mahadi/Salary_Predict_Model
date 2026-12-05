@@ -1,2 +1,3 @@
-# Linear-Regression
+# Random Forest Classifier
+
 Machine Learning project using RFC
