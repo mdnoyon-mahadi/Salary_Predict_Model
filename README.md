@@ -1,2 +1,2 @@
 # Linear-Regression
-Machine Learning project using Linear Regression
+Machine Learning project using RFC
